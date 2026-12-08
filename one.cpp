@@ -11,22 +11,34 @@ public: // access modifiers
     string dept;
     string subject;
 
+    
     // methods /member functions
     void changeDept(string newDept)
     {
 
         dept = newDept;
     }
-    //setter-> to set the values of private data members
-    void setSalary(int s){
+    // setter-> to set the values of private data members
+    void setSalary(int s)
+    {
         salary = s;
     }
-    //getter-> to get the values of private data members
+    // getter-> to get the values of private data members
     double getSalary()
     {
-        return salary;  
+        return salary;
     }
-}; //Encapsulation
+}; // Encapsulation
+
+class Account
+{
+private:
+    double balance;
+
+public:
+    string accountID;
+    string username;
+};
 int main()
 {
     cout << "Hello World";
