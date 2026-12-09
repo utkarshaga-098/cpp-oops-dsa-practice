@@ -11,7 +11,10 @@ public: // access modifiers
     string dept;
     string subject;
 
-    
+    Teacher()
+    {
+        dept = "Computer Science"; //this sets the department of all teachers to be computer science
+    }
     // methods /member functions
     void changeDept(string newDept)
     {
@@ -46,7 +49,7 @@ int main()
     Teacher t1;
     t1.name = "Deepika";
     t1.subject = "C++";
-    t1.dept = "Computer Science";
+    
     t1.setSalary(34343);
     cout << t1.name << endl;
 
